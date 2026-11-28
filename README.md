@@ -145,5 +145,124 @@ curl -I https://YOUR_ASSIGNED_DOMAIN
 | Identified technology | YOUR_RESULT |
 | Vendor | YOUR_RESULT |
 
-**Observation:**# Week-2
+**Observation:** Explain the detection result.
 
+### 6 · DNSRecon — DNS Enumeration
+
+`TOOL: DNSRECON`
+
+**Purpose:** Enumerate DNS records and identify domain-related information.
+
+| Record / Finding | Result |
+|---|---|
+| SOA | YOUR_RESULT |
+| NS | YOUR_RESULT |
+| A | YOUR_RESULT |
+| MX | YOUR_RESULT |
+| TXT | YOUR_RESULT |
+| Other | YOUR_RESULT |
+
+**Observation:** Summarise the DNS records discovered.
+
+---
+
+# 🌐 Practical 2 — Network Scanning & Discovery
+
+*MODULE W2-PM5 · NMAP + ZENMAP*
+
+### Objective
+
+Discover active devices on the authorised local network, record available IP and MAC address information, and visualise discovered hosts using Zenmap.
+
+### Scan Configuration
+
+| Parameter | Result |
+|---|---|
+| Tool | Nmap through Zenmap |
+| Profile | Ping Scan |
+| Network | YOUR_LOCAL_SUBNET |
+| Active hosts found | YOUR_RESULT |
+| Scan duration | YOUR_RESULT |
+| Scan date | YOUR_DATE |
+
+### Command
+
+```bash
+nmap -sn YOUR_AUTHORISED_SUBNET
+```
+
+- `nmap` — Network discovery tool.
+- `-sn` — Host discovery without a port scan.
+- Target — Your authorised local network.
+
+### Active Hosts Discovered
+
+| No. | IP Address | MAC Address | Vendor / Result |
+|---|---|---|---|
+| 01 | YOUR_RESULT | YOUR_RESULT | YOUR_RESULT |
+| 02 | YOUR_RESULT | YOUR_RESULT | YOUR_RESULT |
+
+### Scan Snapshot
+
+| Hosts discovered | Addresses scanned | Scan time |
+|---|---|---|
+| YOUR_RESULT | YOUR_RESULT | YOUR_RESULT |
+
+**Observations:**
+
+- Number of active hosts discovered.
+- MAC address information observed.
+- Network discovery results.
+- Zenmap topology visualisation.
+
+### 🧭 Understanding the Topology View
+
+Zenmap provides a graphical representation of hosts discovered by Nmap. Its topology view helps make network discovery results easier to understand.
+
+---
+
+## 📊 Consolidated Findings
+
+| Tool | Activity | Main Result |
+|---|---|---|
+| WHOIS | Domain registration lookup | YOUR_RESULT |
+| WhatWeb | Technology fingerprinting | YOUR_RESULT |
+| Nslookup | DNS resolution | YOUR_RESULT |
+| cURL | HTTP header inspection | YOUR_RESULT |
+| WAFW00F | WAF detection | YOUR_RESULT |
+| DNSRecon | DNS enumeration | YOUR_RESULT |
+| Nmap | Host discovery | YOUR_RESULT |
+| Zenmap | Network visualisation | YOUR_RESULT |
+
+---
+
+## 🧠 Learning Outcomes
+
+During these practicals, I gained hands-on experience with:
+
+- Domain registration research using WHOIS.
+- Website technology fingerprinting using WhatWeb.
+- DNS resolution using Nslookup.
+- HTTP response-header inspection using cURL.
+- WAF identification using WAFW00F.
+- DNS record enumeration using DNSRecon.
+- Local host discovery using Nmap.
+- Network topology visualisation using Zenmap.
+- Documenting and interpreting reconnaissance findings.
+
+## 🏁 Conclusion
+
+Week 02 strengthened my understanding of the initial stages of a cybersecurity assessment, including footprinting, reconnaissance, DNS enumeration, technology identification, and network discovery.
+
+Working with these tools helped me understand how to collect and interpret information about a domain and identify active devices within an authorised network.
+
+These exercises also reinforced the importance of accurate documentation and responsible security practices.
+
+---
+
+### `END OF WEEK 02 REPORT`
+
+**Sufiyan Pathan**  
+Cybersecurity Intern · Networkwalks
+
+*W2-PM1 — Footprinting & Reconnaissance · W2-PM5 — Network Scanning*
